@@ -6,6 +6,7 @@ title: "MaizeSiteTrace V3.3"
 type: software
 
 version: "3.3"
+doi: "10.5281/zenodo.24278931"
 
 authors:
   - family-names: "Cocozza"
