@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use MaizeSiteTrace V3.3 in your research, please cite the software and the associated scientific preprint."
+
+title: "MaizeSiteTrace V3.3"
+
+type: software
+
+version: "3.3"
+
+authors:
+  - family-names: "Cocozza"
+    given-names: "Luigi"
+    affiliation: "CREA - Research Centre for Genomics and Bioinformatics"
+    orcid: "https://orcid.org/0009-0004-5698-0287"
+
+repository-code: "https://github.com/luigicocozza/MaizeSiteTrace"
+
+url: "https://github.com/luigicocozza/MaizeSiteTrace"
+
+abstract: >
+  MaizeSiteTrace V3.3 is a computational software system
+  developed by Luigi Cocozza for transcript-level
+  prioritization of candidate microRNA target sites
+  in maize (Zea mays).
+
+keywords:
+  - Artificial Intelligence
+  - Machine Learning
+  - Bioinformatics
+  - Plant Genomics
+  - Computational Biology
+  - microRNA
+  - Target Prediction
+  - Zea mays
+  - Maize
+  - MaizeSiteTrace
+
+preferred-citation:
+  type: unpublished
+  title: "MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize"
+  authors:
+    - family-names: "Cocozza"
+      given-names: "Luigi"
+      orcid: "https://orcid.org/0009-0004-5698-0287"
+  year: 2026
+  doi: "10.64898/2026.12.03.771111"
+  url: "https://doi.org/10.64898/2026.12.03.771111"
+  notes: "Scientific preprint deposited on bioRxiv."
