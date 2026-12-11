@@ -200,3 +200,20 @@ Research interests:
 ---
 
 MaizeSiteTrace V3.3 | Luigi Cocozza | 2026
+
+## Official Software Archive and Persistent DOI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24278931.svg)](https://doi.org/10.5281/zenodo.24278931)
+
+MaizeSiteTrace V3.3 is archived on Zenodo.
+
+- Author: Luigi Cocozza
+- Software version: 3.3
+- Publication date: November 17, 2026
+- Version DOI: https://doi.org/10.5281/zenodo.24278931
+- All versions DOI: https://doi.org/10.5281/zenodo.24278930
+- Official archive: https://zenodo.org/records/24278931
+- Associated preprint: https://doi.org/10.64898/2026.12.03.771111
+
+The archived software remains subject to its original
+Software Use Only License.
